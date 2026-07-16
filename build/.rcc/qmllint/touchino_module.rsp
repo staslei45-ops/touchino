@@ -1,0 +1,10 @@
+-I
+/home/pu/Документы/touchino/build
+-I
+/usr/lib64/qt6/qml
+--resource
+/home/pu/Документы/touchino/build/.qt/rcc/qmake_Touchino.qrc
+--resource
+/home/pu/Документы/touchino/build/.qt/rcc/touchino_raw_qml_0.qrc
+--module
+Touchino

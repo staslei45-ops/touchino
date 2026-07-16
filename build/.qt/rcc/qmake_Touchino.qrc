@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/Touchino">
+    <file alias="qmldir">/home/pu/Документы/touchino/build/Touchino/qmldir</file>
+  </qresource>
+</RCC>
+

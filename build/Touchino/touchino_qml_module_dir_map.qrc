@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/Touchino">/home/pu/Документы/touchino/build/Touchino</file>
+
+  </qresource>
+</RCC>

@@ -1,0 +1,15 @@
+--bare
+-I
+/home/pu/Документы/touchino/build
+-I
+/usr/lib64/qt6/qml
+--resource
+/home/pu/Документы/touchino/build/.qt/rcc/qmake_Touchino.qrc
+--resource
+/home/pu/Документы/touchino/build/.qt/rcc/touchino_raw_qml_0.qrc
+/home/pu/Документы/touchino/qml/Main.qml
+/home/pu/Документы/touchino/qml/CodeEditor.qml
+/home/pu/Документы/touchino/qml/LibraryManager.qml
+/home/pu/Документы/touchino/qml/SerialMonitor.qml
+--json
+/home/pu/Документы/touchino/build/touchino_qmllint.json

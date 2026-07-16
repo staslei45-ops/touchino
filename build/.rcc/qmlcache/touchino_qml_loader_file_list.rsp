@@ -1,0 +1,8 @@
+--resource
+/home/pu/Документы/touchino/build/.qt/rcc/qmake_Touchino.qrc
+--resource
+/home/pu/Документы/touchino/build/.qt/rcc/touchino_raw_qml_0.qrc
+/Touchino/qml/Main.qml
+/Touchino/qml/CodeEditor.qml
+/Touchino/qml/LibraryManager.qml
+/Touchino/qml/SerialMonitor.qml

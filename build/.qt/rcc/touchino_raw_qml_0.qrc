@@ -1,0 +1,10 @@
+<RCC>
+  <qresource prefix="/Touchino/">
+    <file alias="qml/Main.qml">/home/pu/Документы/touchino/qml/Main.qml</file>
+    <file alias="qml/CodeEditor.qml">/home/pu/Документы/touchino/qml/CodeEditor.qml</file>
+    <file alias="qml/LibraryManager.qml">/home/pu/Документы/touchino/qml/LibraryManager.qml</file>
+    <file alias="qml/SerialMonitor.qml">/home/pu/Документы/touchino/qml/SerialMonitor.qml</file>
+    <file alias="libraries.txt">/home/pu/Документы/touchino/libraries.txt</file>
+  </qresource>
+</RCC>
+

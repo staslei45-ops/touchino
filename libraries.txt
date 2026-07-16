@@ -1,0 +1,21 @@
+# One library per line. Edit freely — "Install ALL" reads this file.
+Servo
+Adafruit Unified Sensor
+DHT sensor library
+LiquidCrystal
+ArduinoJson
+Adafruit NeoPixel
+WiFi
+ESP32Servo
+OneWire
+DallasTemperature
+IRremote
+RTClib
+SD
+Wire
+SPI
+Keypad
+TinyGPSPlus
+PubSubClient
+Bounce2
+Adafruit GFX Library

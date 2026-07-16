@@ -1,0 +1,14 @@
+-rootPath
+/home/pu/Документы/touchino
+-cmake-output
+-output-file
+/home/pu/Документы/touchino/build/.qt/qml_imports/touchino_conf.cmake
+-importPath
+/home/pu/Документы/touchino/build/Touchino
+-importPath
+/home/pu/Документы/touchino/build
+-importPath
+/usr/lib64/qt6/qml
+-qrcFiles
+/home/pu/Документы/touchino/build/.qt/rcc/qmake_Touchino.qrc
+/home/pu/Документы/touchino/build/.qt/rcc/touchino_raw_qml_0.qrc

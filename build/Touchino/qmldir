@@ -1,0 +1,8 @@
+module Touchino
+typeinfo touchino.qmltypes
+prefer :/Touchino/
+Main 1.0 qml/Main.qml
+CodeEditor 1.0 qml/CodeEditor.qml
+LibraryManager 1.0 qml/LibraryManager.qml
+SerialMonitor 1.0 qml/SerialMonitor.qml
+
